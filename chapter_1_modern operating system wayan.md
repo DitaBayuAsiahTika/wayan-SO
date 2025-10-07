@@ -21,3 +21,15 @@ Menjelaskan bagaimana mesin memahami bahasa manusia dan penerapannya pada chatbo
 
 ## Section 1.8 — Computer Vision
 Membahas pengenalan gambar, deteksi objek, dan aplikasi seperti self-driving car.
+
+## Section 1.9 — AI dalam Industri
+Membahas penggunaan AI di bidang kesehatan, keuangan, transportasi, dan manufaktur.
+
+## Section 1.10 — AI dan Cloud Computing
+Menjelaskan integrasi AI dengan layanan cloud (misal AWS AI, Google Cloud AI, Azure ML).
+
+## Section 1.11 — Masa Depan AI
+Prediksi tren AI seperti AGI (Artificial General Intelligence) dan AI etis.
+
+## Section 1.12 — Kesimpulan
+Menegaskan pentingnya memahami prinsip dasar AI untuk menghadapi era digital.
